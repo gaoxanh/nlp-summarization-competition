@@ -1,8 +1,8 @@
 import streamlit as st
 
-st.set_page_config(page_title="Research Vault", page_icon="🌿", layout="wide")
+st.set_page_config(page_title="N.T.X.Ngoc | Academic Profile", page_icon="🌿", layout="wide")
 
-# ------------------- EDIT YOUR PROFILE HERE -------------------
+# ------------------- INFORMATION PROFILE -------------------
 NAME = "Nguyen Thi Xuan Ngoc"
 EMAIL = "Ngtxngocc@gmail.com"
 AFFILIATION = "University of Information Technology · Vietnam"
