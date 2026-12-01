@@ -59,7 +59,7 @@ a {color:var(--olive)!important;}
 
 st.markdown(f"""
 <div class="navbar">
- <div class="brand">🌿 {NAME.upper()} / VAULT</div>
+ <div class="brand">🌿 {NAME.upper()} </div>
  <div class="navmeta">PERSONAL RESEARCH ARCHIVE &nbsp; · &nbsp; VIETNAM</div>
 </div>
 """, unsafe_allow_html=True)
@@ -118,6 +118,6 @@ st.markdown(f"""
 st.markdown("""
 <div class="footer">
  <span>BUILT WITH CURIOSITY · NOT FINISHED, JUST GROWING</span>
- <span>© 2026 / RESEARCH VAULT</span>
+ <span>© 2026 / RESEARCH NLP</span>
 </div>
 """, unsafe_allow_html=True)
