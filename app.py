@@ -84,7 +84,7 @@ st.markdown('<div class="section-head"><h2>THE COLLECTION</h2><span>SELECTED WOR
 
 # Chibi illustration-like collection cards: emoji, decorative symbols and whimsical labels
 items = [
-    ("01", "🧠", "CODE SUMMARIZATION", "Graph-based source code summarization · AST / data-flow representations.", "IE233 · GRAPH NLP"),
+    ("01", "🧠", "CODE SUMMARIZATION", "Graph-based source code summarization · AST / data-flow representations.", "GRAPH NLP"),
     ("02", "🗳️", "COLLECTIVE SUMMARIZATION", "Exploring ways to summarize citizen proposals while preserving viewpoints.", "MULTIDEMS · SOCIAL NLP"),
     ("03", "🧪", "EXPERIMENT LAB", "Model comparisons, evaluation, error analysis, and reproducible experiments.", "METHODS · EVALUATION"),
     ("04", "📚", "NOTES & REFERENCES", "A growing shelf of research ideas, papers, and learning notes.", "READING · IDEAS"),
